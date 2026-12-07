@@ -35,6 +35,17 @@
             />
 
         <TextView
+            android:layout_toEndOf="@id/crimeSolvedCheckBox"
+            android:layout_below="@id/crimeDate"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:padding="15dp"
+            android:id="@+id/crimeSignature"
+            android:text="signature"
+            android:textColor="@color/gray"
+            android:textSize="14sp"/>
+
+        <TextView
             android:layout_toEndOf="@id/crimeTitle"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"

@@ -11,7 +11,7 @@ class CrimeRepository private constructor(context: Context) {
         context.applicationContext,
         CrimeDatabase::class.java,
         DATABASE_NAME
-    ).addMigrations(migration_1_2, migration_2_3, migration_3_4).build()
+    ).addMigrations(migration_1_2, migration_2_3, migration_3_4,migration_4_5).build()
 
     private val crimeDao = database.crimeDao()
 

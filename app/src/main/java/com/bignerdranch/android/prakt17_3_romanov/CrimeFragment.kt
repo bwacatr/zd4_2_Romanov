@@ -45,6 +45,7 @@ class CrimeFragment : Fragment() {
         private lateinit var spinner: Spinner
         private lateinit var crime: Crime
         private lateinit var titleField: EditText
+        private lateinit var signatureField: EditText
         private lateinit var dateButton: Button
         private lateinit var reportButton: Button
         private lateinit var suspectButton: Button
@@ -82,6 +83,9 @@ class CrimeFragment : Fragment() {
 
             titleField = view.findViewById(R.id.crime_title) as EditText
             titleField.setText(crime.title)
+
+            signatureField = view.findViewById(R.id.signatureEditText)
+            signatureField.setText(crime.signature)
 
             dateButton = view.findViewById(R.id.crime_date) as Button
             dateButton.text = DateFormat.format(DATE_FORMAT, crime.date).toString()
@@ -152,7 +156,7 @@ class CrimeFragment : Fragment() {
             saveButton.setOnClickListener {
                 crime.title = titleField.text.toString()
                 crime.isSolved = solvedCheckBox.isChecked
-
+                crime.signature = signatureField.text.toString()
 
                 thread {
                     CrimeRepository.get().upsertCrime(crime)

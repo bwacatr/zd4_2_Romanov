@@ -25,11 +25,25 @@
         style="?android:listSeparatorTextViewStyle"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
+        android:text="Signature"
+        />
+
+    <EditText
+        android:id="@+id/signatureEditText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Enter your name"
+        />
+
+    <TextView
+        style="?android:listSeparatorTextViewStyle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
         android:text="Category"
         />
 
     <Spinner
-        android:padding="15dp"
+        android:padding="5dp"
         android:id="@+id/chooseCategory"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"

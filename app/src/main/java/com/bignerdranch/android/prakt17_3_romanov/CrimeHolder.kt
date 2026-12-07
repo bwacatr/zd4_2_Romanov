@@ -19,6 +19,8 @@ class CrimeHolder(
     private val dateTextView: TextView = itemView.findViewById(R.id.crimeDate)
     private val solvedCheckBox: CheckBox = itemView.findViewById(R.id.crimeSolvedCheckBox)
     private val categoryTextView: TextView = itemView.findViewById(R.id.crimeCategory)
+
+    private val signatureTextView: TextView = itemView.findViewById(R.id.crimeSignature)
     private var currentCrime: Crime? = null
 
     init {
@@ -33,6 +35,7 @@ class CrimeHolder(
         dateTextView.text = formatDate(crime.date)
         solvedCheckBox.isChecked = crime.isSolved
         categoryTextView.text = crime.category
+        signatureTextView.text = crime.signature
     }
 
     private fun formatDate(date: Date): String =
